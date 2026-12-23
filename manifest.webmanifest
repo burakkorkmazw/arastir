@@ -1,0 +1,20 @@
+{
+ "id":"./",
+ "name":"Araştır · Keşfet ve Oyna",
+ "short_name":"Araştır",
+ "lang":"tr",
+ "scope":"./",
+ "start_url":"./",
+ "background_color":"#fffaf3",
+ "theme_color":"#182330",
+ "display":"standalone",
+ "icons":[
+  {"src":"./app-192.png","sizes":"192x192","type":"image/png"},
+  {"src":"./app-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+ ],
+ "shortcuts":[
+  {"name":"Oyunlar","url":"./#oyunlar"},
+  {"name":"Araştırma","url":"./#arastir"},
+  {"name":"Arşiv","url":"./#arsiv"}
+ ]
+}
